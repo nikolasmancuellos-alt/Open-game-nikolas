@@ -1,0 +1,10 @@
+{
+  "name": "opengame-lite-nikolas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Base liviana para juegos web móviles inspirada en OpenGame",
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "python3 -m http.server 5173"
+  }
+}
